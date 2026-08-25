@@ -1,0 +1,5 @@
+run,blackspotted_orange,cankered_orange,fresh_orange,green_orange,rotten_orange,overall
+shallow_noaug,1.0000,0.9956,0.9822,1.0000,0.9933,0.9938
+shallow_aug,1.0000,1.0000,0.9800,1.0000,0.9933,0.9943
+deep_noaug,1.0000,0.9889,0.9956,1.0000,0.9978,0.9962
+deep_aug,1.0000,0.9800,0.9933,1.0000,0.9822,0.9905
